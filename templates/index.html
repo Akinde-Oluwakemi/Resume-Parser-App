@@ -1,0 +1,13 @@
+
+<h2>Resume Parser</h2>
+
+<form method="post">
+<textarea name="resume" rows="10" cols="50"></textarea>
+<br>
+<button>Parse</button>
+</form>
+
+{% if emails %}
+<p>Emails: {{emails}}</p>
+<p>Phones: {{phones}}</p>
+{% endif %}
